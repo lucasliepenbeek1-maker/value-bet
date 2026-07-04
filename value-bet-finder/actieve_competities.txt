@@ -1,0 +1,111 @@
+16 - World Cup (International) upcoming=3 live=0
+22 - 1st Division (Norway) upcoming=3 live=0
+40 - Allsvenskan (Sweden) upcoming=1 live=0
+55 - Ykkosliiga (Finland) upcoming=2 live=0
+169 - Vysshaya Liga (Belarus) upcoming=1 live=0
+178 - Premium Liiga (Estonia) upcoming=1 live=0
+188 - Besta deild (Iceland) upcoming=1 live=0
+192 - Premier Division (Ireland) upcoming=5 live=0
+193 - First Division (Ireland) upcoming=4 live=0
+197 - Virsliga (Latvia) upcoming=1 live=0
+198 - A Lyga (Lithuania) upcoming=1 live=0
+240 - LigaPro Primera A (Ecuador) upcoming=1 live=0
+335 - Coupe de France (France) upcoming=0 live=1
+390 - Brasileiro Serie B (Brazil) upcoming=0 live=11
+493 - Regionalliga West (Germany Amateur) upcoming=0 live=1
+594 - National League (New Zealand) upcoming=1 live=0
+649 - Chinese Super League (China) upcoming=1 live=0
+673 - Premier League (Faroe Islands) upcoming=1 live=0
+674 - 1st deild (Faroe Islands) upcoming=1 live=0
+675 - 1. deild (Iceland) upcoming=4 live=0
+678 - Esiliiga (Estonia) upcoming=1 live=0
+682 - Premier League (Kazakhstan) upcoming=1 live=0
+695 - U19 UEFA European Championship, Women (International Youth) upcoming=2 live=0
+776 - Pervaya Liga (Belarus) upcoming=1 live=0
+780 - World Championship Qualification Women, Europe (International) upcoming=0 live=1
+785 - Pervaya Liga (Kazakhstan) upcoming=3 live=0
+853 - Club Friendly Games (International Clubs) upcoming=51 live=15
+879 - Youth League (Russia) upcoming=8 live=0
+1072 - U23 Friendly Games (International Youth) upcoming=0 live=1
+1117 - U21 Pro League (Belgium) upcoming=0 live=1
+1254 - Segunda Division (Paraguay) upcoming=2 live=0
+1258 - South Australia NPL (Australia) upcoming=1 live=1
+1268 - Queensland NPL (Australia) upcoming=1 live=0
+1275 - Victoria, NPL (Australia) upcoming=2 live=0
+1638 - Northern NSW NPL (Australia) upcoming=2 live=2
+1690 - National Womens Soccer League (USA) upcoming=3 live=0
+1760 - Victoria Premier League 2 (Australia) upcoming=3 live=0
+1772 - WK-League (Republic of Korea) upcoming=0 live=1
+2142 - Super League (Zambia) upcoming=0 live=3
+2386 - Premier League (Lebanon) upcoming=3 live=1
+2436 - Premier League (Tanzania) upcoming=0 live=1
+15027 - Serie B (Ecuador) upcoming=1 live=0
+15281 - U20 Paulista (Brazil) upcoming=13 live=0
+15283 - 2. deild (Iceland) upcoming=2 live=0
+15335 - Brasileiro Serie D (Brazil) upcoming=0 live=1
+16904 - Victoria NPL, Women (Australia) upcoming=4 live=0
+17028 - NIFL Charity Shield (Northern Ireland) upcoming=1 live=0
+18318 - Ykkonen, Women (Finland) upcoming=1 live=0
+18340 - South Australia NPL, Women (Australia) upcoming=3 live=0
+19486 - Premier League, Women (Northern Ireland) upcoming=4 live=0
+19494 - Super League (Malawi) upcoming=0 live=1
+20576 - Mocambola (Mozambique) upcoming=1 live=0
+23551 - Azadegan League (Iran) upcoming=7 live=0
+26174 - Primera C (Argentina) upcoming=0 live=1
+26622 - Top League (Kyrgyzstan) upcoming=1 live=0
+26910 - Kakkonen Playoffs (Finland) upcoming=1 live=0
+26922 - Premier League (Syria) upcoming=5 live=0
+27070 - Primera A, Apertura (Colombia) upcoming=0 live=1
+27765 - Liga de Ascenso, Clausura (Costa Rica) upcoming=0 live=4
+28163 - USL Championship (USA) upcoming=1 live=0
+28165 - USL League One (USA) upcoming=2 live=0
+28424 - National Premier Soccer League (USA) upcoming=5 live=0
+28623 - Premier League (Mongolia) upcoming=1 live=3
+28743 - USL League Two (USA) upcoming=17 live=2
+28879 - 3. deild (Iceland) upcoming=1 live=1
+32311 - Vtoraya Liga (Belarus) upcoming=7 live=0
+32341 - Queensland Premier League 1 (Australia) upcoming=2 live=0
+32351 - NSW Premier League, Women (Australia) upcoming=0 live=1
+32353 - U20 NSW NPL (Australia) upcoming=1 live=0
+32355 - NSW League One (Australia) upcoming=2 live=0
+32357 - NSW League Two (Australia) upcoming=2 live=0
+32365 - Tasmania Super League, Women (Australia) upcoming=2 live=0
+32367 - Victoria Premier League 1 (Australia) upcoming=3 live=0
+33307 - U20 NSW Premier League 2 (Australia) upcoming=2 live=1
+33656 - Premier League (Ethiopia) upcoming=2 live=4
+33954 - South Australia State League 1 (Australia) upcoming=2 live=0
+34066 - II Lyga (Lithuania) upcoming=3 live=0
+36215 - SRL Club Friendlies (Simulated Reality League) upcoming=3 live=2
+36225 - K-League 1 SRL (Simulated Reality League) upcoming=3 live=0
+36479 - MLS Next Pro (USA) upcoming=0 live=3
+37169 - USL W League (USA) upcoming=8 live=0
+38785 - World Cup (Simulated Reality League) upcoming=3 live=0
+39781 - U20 Cearense (Brazil) upcoming=2 live=0
+42093 - I-League 2 (India) upcoming=0 live=1
+42285 - Primera Division, Women (Chile) upcoming=5 live=0
+45533 - U23 Queensland NPL (Australia) upcoming=1 live=0
+45535 - U23 Queensland Premier League 1 (Australia) upcoming=3 live=0
+45547 - Queensland Premier League 1, Women (Australia) upcoming=1 live=0
+45641 - South Australia State League 2 (Australia) upcoming=2 live=0
+45647 - South Australia State League, Women (Australia) upcoming=2 live=0
+45649 - South Australia NPL, Reserves (Australia) upcoming=3 live=0
+45653 - South Australia State League 1, Reserves (Australia) upcoming=4 live=0
+45655 - South Australia State League 2, Reserves (Australia) upcoming=5 live=0
+45663 - South Australia NPL, Reserves, Women (Australia) upcoming=5 live=0
+45671 - Victoria Premier League, Women (Australia) upcoming=0 live=1
+45673 - U23 Victoria NPL (Australia) upcoming=1 live=0
+45675 - U23 Victoria Premier League 1 (Australia) upcoming=4 live=1
+45681 - U20 Victoria NPL, Women (Australia) upcoming=5 live=0
+45771 - Northern NSW NPL, Reserves (Australia) upcoming=2 live=0
+46671 - Kolmonen (Finland) upcoming=11 live=1
+46716 - Tasmania Northern Championship (Australia) upcoming=1 live=0
+46718 - Tasmania Southern Championship (Australia) upcoming=2 live=0
+47478 - Russian Cup, Women (Russia) upcoming=1 live=0
+47568 - Chatham Cup (New Zealand) upcoming=7 live=0
+48000 - Primera Division (Guatemala) upcoming=0 live=3
+48056 - U21 Liga MX (Mexico) upcoming=0 live=1
+48413 - DFA Premier (Dominica) upcoming=1 live=0
+49908 - U23 Capital NPL (Australia) upcoming=1 live=0
+49938 - Western Australia Division 1, Women (Australia) upcoming=1 live=0
+49940 - Northern Territory Premier League (Australia) upcoming=2 live=0
+52038 - Carioca, Serie C (Brazil) upcoming=2 live=0

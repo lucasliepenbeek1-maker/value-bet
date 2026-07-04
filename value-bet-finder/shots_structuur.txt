@@ -1,0 +1,12 @@
+Huidige tijd (UTC): 2026-07-03T12:53:14.590752+00:00
+
+Eerstvolgende wedstrijden:
+  id1000001653452503 start om 2026-07-03T18:00:00.000Z
+  id1000019266854112 start om 2026-07-03T18:45:00.000Z
+  id1000019266854108 start om 2026-07-03T18:45:00.000Z
+  id1000019266854114 start om 2026-07-03T18:45:00.000Z
+  id1000019266854106 start om 2026-07-03T18:45:00.000Z
+
+Check shots-markten voor: id1000001653452503
+
+Nog steeds geen shots-markten gevonden, ook niet bij de eerstvolgende wedstrijd.

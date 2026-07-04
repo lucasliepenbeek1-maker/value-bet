@@ -1,0 +1,8 @@
+Australië ID's gevonden: ['4741', '7410', '22485', '22578', '22667', '36910', '49021', '273495', '718633']
+Egypte ID's gevonden: ['4758', '22679', '48836', '132930', '376278', '736671', '985949', '1306698']
+
+Wedstrijd gevonden: id1000001653452503, start: 2026-07-03T18:00:00.000Z
+
+Aantal bookmakers met odds voor deze wedstrijd: 134
+
+Geen shots-markten gevonden bij geen enkele bookmaker voor deze wedstrijd.
