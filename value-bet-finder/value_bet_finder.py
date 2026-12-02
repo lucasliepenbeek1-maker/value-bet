@@ -337,6 +337,6 @@ if __name__ == "__main__":
     try:
         main()
     except requests.RequestException as exc:
-        raise SystemExit(f"API/netwerkfout: {exc}") from exc
+        raise SystemExit(f"API/netwerkfout: {str(exc).replace(API_KEY, '[REDACTED]')}") from exc
     except RuntimeError as exc:
         raise SystemExit(str(exc)) from exc
