@@ -1,0 +1,10 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime output and cache
+odds_cache/
+__pycache__/
+*.py[cod]
+value_bets.csv
