@@ -51,8 +51,8 @@ COMPARE_BOOKMAKERS = {
     key.strip()
     for key in os.environ.get(
         "COMPARE_BOOKMAKERS",
-        "unibet_nl,williamhill,betfair_ex_eu,betvictor,betsson,"
-        "tipico_de,onexbet,marathonbet,nordicbet",
+        "unibet_nl,williamhill,betfair_ex_eu,pinnacle,betsson,"
+        "onexbet,marathonbet,nordicbet,matchbook,coolbet,sport888",
     ).split(",")
     if key.strip()
 }
